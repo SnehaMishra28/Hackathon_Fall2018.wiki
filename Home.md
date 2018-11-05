@@ -50,8 +50,26 @@ PPT for the project, explaining the features and architecture can be found here
 ## Code for the Project:  
 The code (JAVA, curl, unix) for the project can be found [here](https://github.com/SnehaMishra28/Hackathon_Fall2018/tree/master/Source)
 
+## Code Snippet for the Project:   
+JAVA code snippet:
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/codeSnippet1.png)
 
-## Screenshots for the Project:   
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/codeSnippet2.png)
+
+Shell Script code snippet:
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellScript.png)
+
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellProcessing.png)
+
+
+## Output Screenshots for the Project:   
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/output1.png)
+
+![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellOutput.png)  
+
+
+
+## Web Page Screenshots:   
 Home Page:  
 ![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/homePage.png)
 
@@ -76,21 +94,3 @@ Take Back Meds Page:
 
 About Page:  
 ![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/aboutPage.png)
-
-
-## Code Snippet for the Project:   
-JAVA code snippet:
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/codeSnippet1.png)
-
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/codeSnippet2.png)
-
-Shell Script code snippet:
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellScript.png)
-
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellProcessing.png)
-
-
-## Output Screenshots for the Project:   
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/output1.png)
-
-![](https://github.com/SnehaMishra28/Hackathon_Fall2018/blob/master/Documents/WebScreenshots/shellOutput.png)
